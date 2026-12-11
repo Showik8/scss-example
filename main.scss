@@ -1,0 +1,85 @@
+@use "_variables.scss" as v;
+@use "_mixins.scss" as m;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100svh;
+  background-color: gray;
+  @include m.flex_col(center);
+}
+
+main {
+  display: inline-flex;
+  width: 700px;
+  background-color: white;
+  border-radius: v.$primary_brr;
+  height: 400px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: v.$circle_bg;
+  @include m.flex_col(center);
+}
+
+.result {
+  background-color: v.$result_bg;
+  width: 45%;
+  @include m.flex_col();
+  border-radius: v.$primary_brr;
+}
+
+.summary {
+  @include m.flex_col();
+  width: 55%;
+}
+
+.card1 {
+  @include m.card();
+  background-color: v.$card1_bg;
+
+  span {
+    color: v.$card1_color;
+  }
+}
+
+.card2 {
+  @include m.card();
+  background-color: v.$card2_bg;
+  color: v.$card2_color;
+}
+
+.card3 {
+  @include m.card();
+  background-color: v.$card3_bg;
+  color: v.$card3_color;
+}
+
+.card4 {
+  @include m.card();
+  background-color: v.$card4_bg;
+  color: v.$card4_color;
+}
+
+h2 {
+  color: black;
+}
+
+button {
+  width: 80%;
+  padding: 10px;
+  border-radius: v.$primary_brr;
+  box-shadow: none;
+  border: none;
+  background-color: v.$primary_button;
+  color: v.$primary_button_text;
+  font-size: 16px;
+}

@@ -1,0 +1,113 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100svh;
+  background-color: gray;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+main {
+  display: inline-flex;
+  width: 700px;
+  background-color: white;
+  border-radius: 20px;
+  height: 400px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: rgb(77, 33, 201);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.result {
+  background-color: rgb(47, 44, 233);
+  width: 45%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+  border-radius: 20px;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 55%;
+}
+
+.card1 {
+  display: inline-flex;
+  justify-content: space-between;
+  width: 80%;
+  height: 60px;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: rgba(255, 85, 85, 0.2);
+}
+.card1 span {
+  color: rgb(255, 0, 0);
+}
+
+.card2 {
+  display: inline-flex;
+  justify-content: space-between;
+  width: 80%;
+  height: 60px;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: rgba(255, 178, 30, 0.2);
+  color: rgb(255, 178, 30);
+}
+
+.card3 {
+  display: inline-flex;
+  justify-content: space-between;
+  width: 80%;
+  height: 60px;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: rgba(60, 152, 114, 0.2);
+  color: rgb(60, 152, 114);
+}
+
+.card4 {
+  display: inline-flex;
+  justify-content: space-between;
+  width: 80%;
+  height: 60px;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: rgba(34, 62, 255, 0.2);
+  color: rgb(34, 62, 255);
+}
+
+h2 {
+  color: black;
+}
+
+button {
+  width: 80%;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: none;
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 16px;
+}/*# sourceMappingURL=main.css.map */

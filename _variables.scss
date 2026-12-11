@@ -1,0 +1,20 @@
+@use "sass:list";
+
+$result_bg: rgba(47, 44, 233, 1);
+$circle_bg: rgba(77, 33, 201, 1);
+
+$card1_bg: rgba(255, 85, 85, 0.2);
+$card1_color: rgb(255, 0, 0);
+
+$card2_bg: rgba(255, 178, 30, 0.2);
+$card2_color: rgba(255, 178, 30, 1);
+
+$card3_bg: rgba(60, 152, 114, 0.2);
+$card3_color: rgba(60, 152, 114, 1);
+
+$card4_bg: rgba(34, 62, 255, 0.2);
+$card4_color: rgba(34, 62, 255, 1);
+
+$primary_brr: 20px;
+$primary_button: green;
+$primary_button_text: white;
